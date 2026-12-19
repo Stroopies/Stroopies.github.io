@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.stroopies.sillons",
+    "sha256_cert_fingerprints": [
+      "7C:35:53:B0:F6:3A:84:78:C9:6F:4F:B3:34:7A:DB:8C:C3:3B:B4:E3:93:D5:CB:F0:35:3F:76:80:82:70:86:CF"
+    ]
+  }
+}]
