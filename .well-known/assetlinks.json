@@ -4,7 +4,8 @@
     "namespace": "android_app",
     "package_name": "io.github.stroopies.sillons",
     "sha256_cert_fingerprints": [
-      "7C:35:53:B0:F6:3A:84:78:C9:6F:4F:B3:34:7A:DB:8C:C3:3B:B4:E3:93:D5:CB:F0:35:3F:76:80:82:70:86:CF"
+      "7C:35:53:B0:F6:3A:84:78:C9:6F:4F:B3:34:7A:DB:8C:C3:3B:B4:E3:93:D5:CB:F0:35:3F:76:80:82:70:86:CF",
+      "4F:08:DC:32:ED:BA:0C:BF:BC:C6:56:F6:5A:ED:8C:DB:D9:B2:24:C8:55:3E:6C:97:3C:A8:0D:C6:3F:A3:71:10"
     ]
   }
 }]
